@@ -1,22 +1,17 @@
 {
   "kind": "resolver",
-  "summary": "Wrote /work/.avd/output.json with both comments resolved as fixed: added `.avd/` to .gitignore and removed the unused `globals` devDependency from package.json. No pushback; both review points were correct.",
+  "summary": "Restored the `yarn-error.log*` entry in .gitignore that had been dropped from the standard Vite scaffold. No other changes were needed; the app code already satisfies all acceptance criteria.",
   "resolutions": [
     {
-      "id": "b8f31774-1cb7-4b07-8cc5-cea44d266109",
+      "id": "bdfba96c-a07d-4828-8943-8e706a0c147b",
       "action": "fixed",
-      "note": "Added `.avd/` to .gitignore so AVD tooling artifacts are not committed."
-    },
-    {
-      "id": "746c6d27-f58d-422b-80b9-b8c24e54347f",
-      "action": "fixed",
-      "note": "Removed `\"globals\": \"^15.12.0\"` from devDependencies; nothing imports it (no eslint.config.js, tsconfigs only include src and vite.config.ts). Chose removal over adding an ESLint config because that would require new dependencies forbidden by acceptance criterion 6."
+      "note": "Added `yarn-error.log*` back to .gitignore immediately after `yarn-debug.log*`, matching the standard Vite React+TypeScript scaffold."
     }
   ],
-  "commitMessage": "chore: ignore .avd artifacts and drop unused globals devDependency",
+  "commitMessage": "chore: restore yarn-error.log* to .gitignore",
   "usage": {
-    "inputTokens": 60036,
-    "outputTokens": 1550,
+    "inputTokens": 31382,
+    "outputTokens": 756,
     "cacheReadTokens": 0,
     "cacheWriteTokens": 0
   }
